@@ -23,4 +23,29 @@ For further detail discussions of above mentions (9) point let start with point 
 
 # Exploratory or Primary Data Analysis
 
-![](https://github.com/kumarbirendra/ai-ml-analysis/blob/master/code/FDA_Data_Analysis.ipynb)
+## Distribution Plots
+![](https://github.com/kumarbirendra/ai-ml-analysis/blob/master/images/distributionplot.png)
+
+## Distribution Plots with KDE=False
+![](https://github.com/kumarbirendra/ai-ml-analysis/blob/master/images/distkdefalse.png)
+
+## Joint Plot
+![](https://github.com/kumarbirendra/ai-ml-analysis/blob/master/images/jointplot.png)
+
+## Joint Plot with HEX
+![](https://github.com/kumarbirendra/ai-ml-analysis/blob/master/images/jointkindhex.png)
+
+## Joint Plot with Kind=Reg
+![](https://github.com/kumarbirendra/ai-ml-analysis/blob/master/images/jointwithkindreg.png)
+
+## KDE Sub Plot
+![](https://github.com/kumarbirendra/ai-ml-analysis/blob/master/images/kdesubplot.png)
+
+## Pairplot
+![](https://github.com/kumarbirendra/ai-ml-analysis/blob/master/images/pairplot.png)
+
+## Pair Plot with Hue
+![](https://github.com/kumarbirendra/ai-ml-analysis/blob/master/images/pairwithhue.png)
+
+## Rug Plot
+![](https://github.com/kumarbirendra/ai-ml-analysis/blob/master/images/rugplot.png)
