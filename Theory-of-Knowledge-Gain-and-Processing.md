@@ -22,3 +22,5 @@ As building Artificial Intelligence leveraged application is tedious and complex
 For further detail discussions of above mentions (9) point let start with point (3) Exploratory or Primary Data Analysis.
 
 # Exploratory or Primary Data Analysis
+
+![](https://github.com/kumarbirendra/ai-ml-analysis/blob/master/code/FDA_Data_Analysis.ipynb)
