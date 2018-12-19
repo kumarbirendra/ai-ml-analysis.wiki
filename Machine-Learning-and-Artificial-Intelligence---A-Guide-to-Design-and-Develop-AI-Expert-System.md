@@ -1,4 +1,4 @@
-# Welcome to the Theory of Knowledge Gain and Processing wiki!
+# Developing Artificial Intelligence System!
 
 # Introduction 
 With the invent of low cost of cloud computing and availability of robust ML libraries supporting multiples languages, Artificial Intelligence and Machine Learning is now gaining more momentum and new intelligence based application are being developed. The fundamentals of an Artificial Intelligence applications are to learn intelligence or insight from data (structured or unstructured) and act upon them. New AI applications like Self Driving cars, AI based Distributed Hedge Funds, AI based Auto Portfolio Management and Stocks Trading, Artificial Intelligence based Robots in different areas like Military, Hospitality, AI leveraged Code Generation Actors and Auto Testing is some of them. Artificial Intelligence based applications are going to disrupt many more areas of human life. 
